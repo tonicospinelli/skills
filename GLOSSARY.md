@@ -18,6 +18,11 @@ A `wayfinder` unit: a child **Issue** of a `wayfinder:map` holding a *question* 
 **Triage role**:
 A canonical state-machine label applied to an **Issue** during triage (e.g. `needs-triage`, `ready-for-afk`). Each role maps to a real label string in the **Issue tracker** via `docs/agents/triage-labels.md`.
 
+**Vertical slice (architecture)**:
+A unit of software organized around one feature responsibility, with its behavior kept together from the entry point through any effects it owns. A slice follows the project's naming conventions. This organization applies to CRUD, CQRS, and event-driven systems.
+
+When the system uses aggregates, multiple command slices can share the same aggregate root and its invariants. A command slice can map its domain decision to a single aggregate method. In systems with projections, a projection maintains its read model from the source facts. Queries over that model use the materialized data directly, without loading the aggregate root.
+
 ## Relationships
 
 - An **Issue tracker** holds many **Issues**

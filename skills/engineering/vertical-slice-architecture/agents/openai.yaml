@@ -1,0 +1,5 @@
+interface:
+  display_name: "Vertical Slice Architecture"
+  short_description: "Design, review, and migrate vertical slices"
+policy:
+  allow_implicit_invocation: false

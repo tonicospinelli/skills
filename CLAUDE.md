@@ -28,6 +28,14 @@ Every skill that dispatches a subagent says to start it with a fresh context win
 
 ## Agent skills
 
+### Issue tracker
+
+Use the upstream GitHub issue tracker for contributions to this skill catalog. See [`docs/agents/issue-tracker.md`](./docs/agents/issue-tracker.md).
+
 ### Triage labels
 
 Canonical names, unchanged. See `docs/agents/triage-labels.md`. Issues are judged against [`SCOPE.md`](./SCOPE.md).
+
+### Domain docs
+
+This repository uses one shared glossary. See [`docs/agents/domain.md`](./docs/agents/domain.md).
